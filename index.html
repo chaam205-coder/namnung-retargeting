@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Retargeting Demo - NamNung</title>
+
+    <!-- Meta Pixel Code -->
+    <script>
+    function enableTracking() {
+        if (window.fbq) return;
+
+        !function(f,b,e,v,n,t,s)
+        {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+        n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+        if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+        n.queue=[];t=b.createElement(e);t.async=!0;
+        t.src=v;s=b.getElementsByTagName(e)[0];
+        s.parentNode.insertBefore(t,s)}(window, document,'script',
+        'https://connect.facebook.net/en_US/fbevents.js');
+
+        fbq('init', '1828628638480548');
+        fbq('track', 'PageView');
+    }
+    </script>
+    <!-- End Meta Pixel Code -->
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f8f1;
+            color: #234b32;
+        }
+
+        header {
+            background: #234b32;
+            color: white;
+            padding: 25px;
+            text-align: center;
+            font-size: 32px;
+            font-weight: bold;
+        }
+
+        .hero {
+            padding: 80px 20px;
+            text-align: center;
+            background: #e1ecd5;
+        }
+
+        h1 {
+            font-size: 38px;
+        }
+
+        button {
+            background: #347448;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        .products {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 40px 20px;
+        }
+
+        .product {
+            background: white;
+            padding: 30px;
+            width: 240px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 4px 15px #00000012;
+        }
+
+        footer {
+            background: #234b32;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        #consent {
+            background: white;
+            padding: 20px;
+            text-align: center;
+            border-bottom: 1px solid #ddd;
+        }
+    </style>
+</head>
+
+<body>
+    <header>NamNung</header>
+
+    <div id="consent">
+        <p>Website demo sử dụng Meta Pixel để thử nghiệm
+        theo dõi hành vi truy cập phục vụ học tập.</p>
+
+        <button onclick="enableTracking();document.getElementById('consent').hidden=true">
+            Đồng ý theo dõi
+        </button>
+
+        <button onclick="document.getElementById('consent').hidden=true">
+            Từ chối
+        </button>
+    </div>
+
+    <section class="hero">
+        <h1>Combo Dưỡng tóc Bưởi NamNung</h1>
+        <h2>Tinh túy từ bưởi</h2>
+        <p>Khởi nguồn cho lựa chọn chăm sóc tóc</p>
+
+        <button onclick="
+            if(window.fbq) fbq('track','ViewContent');
+            document.getElementById('products').scrollIntoView({behavior:'smooth'});
+        ">
+            Khám phá sản phẩm
+        </button>
+    </section>
+
+    <section class="products" id="products">
+        <div class="product">
+            <h2>Dầu gội bưởi</h2>
+            <p>Làm sạch tóc và da đầu.</p>
+        </div>
+
+        <div class="product">
+            <h2>Kem xả bưởi</h2>
+            <p>Chăm sóc mái tóc mềm mượt.</p>
+        </div>
+
+        <div class="product">
+            <h2>Xịt dưỡng tóc bưởi</h2>
+            <p>Bổ sung vào chu trình chăm sóc tóc.</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>Chạm nhịp sẻ chia - Cùng NamNung kết nối giá trị</p>
+        <p>Website demo phục vụ học phần Quảng cáo hiển thị và video.</p>
+        <p>Không phải website chính thức của NamNung.</p>
+    </footer>
+</body>
+</html>
